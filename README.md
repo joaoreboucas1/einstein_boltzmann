@@ -7,7 +7,7 @@ The growth of matter perturbations is one of the key theoretical predictions in 
     <img src="dodelson_matter_tk.png" alt="drawing" width="1000"/>
 </p>
 
-References:
+## References:
 - [Cosmological Perturbation Theory in the Synchronous and Conformal
  Newtonian Gauges](https://arxiv.org/pdf/astro-ph/9506072), by Chung-Pei Ma and Edmund Bertschinger.
 - [Modern Cosmology, Second Edition](https://ui.adsabs.harvard.edu/abs/2020moco.book.....D/abstract), by Scott Dodelson and Fabian Schmidt.
